@@ -1,0 +1,227 @@
+"Publicly Traded Companies (by Revenue)"
+Name,Industry,Revenue (USD millions),Revenue growth,Employees,Headquarters
+
+Walmart,Retail,680985,5.1%,2100000,"Bentonville, Arkansas"
+
+Amazon,Retail and cloud computing,637959,11.0%,1556000,"Seattle, Washington"
+
+UnitedHealth Group,Healthcare,400278,7.7%,400000,"Minnetonka, Minnesota"
+
+Apple,Electronics industry,391035,2.0%,164000,"Cupertino, California"
+
+CVS Health,Healthcare,372809,4.2%,259500,"Woonsocket, Rhode Island"
+
+Berkshire Hathaway,Conglomerate,371433,1.9%,392400,"Omaha, Nebraska"
+
+Alphabet,Technology and cloud computing,350018,13.9%,183323,"Mountain View, California"
+
+ExxonMobil,Petroleum industry,349595,1.5%,60900,"Spring, Texas"
+
+McKesson Corporation,Health,308951,11.7%,48000,"Irving, Texas"
+
+Cencora,Pharmacy wholesale,293959,12.1%,44000,"Conshohocken, Pennsylvania"
+
+JPMorgan Chase,Financial services,278906,16.5%,317233,"New York City, New York"
+
+Costco,Retail,254453,5.0%,333000,"Issaquah, Washington"
+
+Cigna,Health insurance,247121,26.6%,72398,"Bloomfield, Connecticut"
+
+Microsoft,Technology and cloud computing,245122,15.7%,228000,"Redmond, Washington"
+
+Cardinal Health,Healthcare,226827,10.6%,48411,"Dublin, Ohio"
+
+Chevron Corporation,Petroleum industry,202792,0.9%,45298,"Houston, Texas"
+
+Bank of America,Financials,184992,11.9%,213193,"Charlotte, North Carolina"
+
+General Motors,Automotive industry,187442,9.1%,162000,"Detroit, Michigan"
+
+Ford Motor Company,Automotive industry,184992,5.0%,171000,"Dearborn, Michigan"
+
+Elevance Health,Healthcare,177011,3.3%,103679,"Indianapolis, Indiana"
+
+Citigroup,Financials,170757,8.9%,227855,"New York City, New York"
+
+Meta Platforms,Technology,164501,21.9%,74067,"Menlo Park, California"
+
+Centene,Healthcare,163071,5.9%,60500,"St. Louis, Missouri"
+
+The Home Depot,Retail,159514,4.5%,470100,"Atlanta, Georgia"
+
+Fannie Mae,Financials,152670,8.1%,8200,"Washington, D.C."
+
+Walgreens Boots Alliance,Pharmaceutical industry,147658,6.2%,252500,"Deerfield, Illinois"
+
+Kroger,Retail,147123,-1.9%,409000,"Cincinnati, Ohio"
+
+Phillips 66,Petroleum industry,145496,-2.9%,13200,"Houston, Texas"
+
+Marathon Petroleum,Petroleum industry,140412,-6.6%,18300,"Findlay, Ohio"
+
+Verizon Communications,Telecommunications,134788,0.6%,99600,"New York City, New York"
+
+Nvidia,Technology,130497,114.2%,36000,"Santa Clara, California"
+
+Goldman Sachs,Financials,126853,17.0%,46500,"New York City, New York"
+
+Wells Fargo,Financials,125397,8.7%,217502,"San Francisco, California"
+
+Valero Energy,Petroleum industry,123974,-10.8%,9910,"San Antonio, Texas"
+
+Comcast,Telecommunications,123731,1.8%,182000,"Philadelphia, Pennsylvania"
+
+State Farm,Financials,122951,18.0%,67381,"Bloomington, Illinois"
+
+AT&T,Conglomerate and telecommunications,122336,-0.1%,140990,"Dallas, Texas"
+
+Freddie Mac,Financials,122052,13.0%,8090,"McLean, Virginia"
+
+Humana,Health insurance,117761,10.7%,65680,"Louisville, Kentucky"
+
+Morgan Stanley,Financials,107285,11.5%,80478,"New York City, New York"
+
+Target Corporation,Retail,106566,-0.8%,440000,"Minneapolis, Minnesota"
+
+StoneX Group,Financials,99888,64.1%,4500,"New York City, New York"
+
+Tesla,Automotive and energy,97690,0.9%,125665,"Austin, Texas"
+
+Dell Technologies,Technology,95567,8.1%,108000,"Round Rock, Texas"
+
+PepsiCo,Beverage,91854,0.4%,319000,"Purchase, New York"
+
+The Walt Disney Company,Media,91361,2.8%,205040,"Burbank, California"
+
+United Parcel Service,Transportation,91070,0.1%,372180,"Atlanta, Georgia"
+
+Johnson & Johnson,Pharmaceutical industry,88821,-6.7%,138100,"New Brunswick, New Jersey"
+
+FedEx,Transportation,87693,-2.7%,422100,"Memphis, Tennessee"
+
+Archer Daniels Midland,Food industry,85530,-8.9%,43213,"Chicago, Illinois"
+
+Procter & Gamble,Consumer products manufacturing,84039,2.5%,108000,"Cincinnati, Ohio"
+
+Lowe's,Retail,83674,-3.1%,215500,"Mooresville, North Carolina"
+
+Energy Transfer Partners,Petroleum industry,82671,5.2%,16248,"Dallas, Texas"
+
+RTX Corporation,Conglomerate,80739,17.1%,186000,"Arlington County, Virginia"
+
+Albertsons,Retail,79238,2.0%,196650,"Boise, Idaho"
+
+Sysco,Food service,78844,3.3%,76000,"Houston, Texas"
+
+Progressive Corporation,Insurance,75372,21.4%,66308,"Mayfield Village, Ohio"
+
+American Express,Financial,74201,10.1%,75100,"New York City, New York"
+
+Lockheed Martin,Aerospace and defense,71043,5.1%,121000,"Bethesda, Maryland"
+
+MetLife,Financials,70986,6.1%,45000,"New York City, New York"
+
+HCA Healthcare,Healthcare,70603,8.7%,271000,"Nashville, Tennessee"
+
+Prudential Financial,Financials,70405,30.4%,37936,"Newark, New Jersey"
+
+Boeing,Aerospace and defense,66517,-14.5%,172000,"Arlington County, Virginia"
+
+Caterpillar,Machinery,64809,-3.4%,112900,"Irving, Texas"
+
+Merck & Co.,Pharmaceutical industry,64168,6.7%,74000,"Kenilworth, New Jersey"
+
+Allstate,Insurance,64106,12.3%,55200,"Northfield Township, Cook County, Illinois"
+
+Pfizer,Pharmaceutical industry,63627,8.8%,81000,"New York City, New York"
+
+IBM,Technology and cloud computing,62753,1.4%,284500,"Armonk, New York"
+
+New York Life Insurance Company,Insurance,62639,15.3%,15131,"New York City, New York"
+
+Delta Air Lines,Airline,61643,6.2%,103000,"Atlanta, Georgia"
+
+Publix,Retail,60177,4.6%,255000,"Lakeland, Florida"
+
+Nationwide Mutual Insurance Company,Financial,58646,7.4%,22453,"Columbus, Ohio"
+
+TD Synnex,Information Technology,58452,1.6%,25750,"Clearwater, Florida"
+
+United Airlines,Airline,57063,6.2%,107300,"Chicago, Illinois"
+
+ConocoPhillips,Petroleum industry,56953,-2.8%,11800,"Houston, Texas"
+
+TJX,Retail,56360,4.0%,364000,"Framingham, Massachusetts"
+
+AbbVie,Pharmaceutical industry,56334,3.7%,55000,"Lake Bluff, Illinois"
+
+Enterprise Products,Petroleum industry,56219,13.1%,7800,"Houston, Texas"
+
+Charter Communications,Telecommunications,55085,0.9%,94500,"Stamford, Connecticut"
+
+Performance Food Group,Food processing,54681,2.5%,36815,"Richmond, Virginia"
+
+American Airlines,Airline,54211,2.7%,133300,"Fort Worth, Texas"
+
+Capital One Financial,Financials,53938,9.0%,52600,"Richmond, Virginia"
+
+Cisco,Telecom hardware manufacturing,53803,-5.6%,90400,"San Jose, California"
+
+HP,Technology,53559,-0.3%,58000,"Palo Alto, California"
+
+Tyson Foods,Food processing,53309,0.8%,138000,"Springdale, Arkansas"
+
+Intel,Technology,53101,-2.1%,108900,"Santa Clara, California"
+
+Oracle Corporation,Technology,52961,6.0%,159000,"Austin, Texas"
+
+Broadcom,Technology,52432,46.4%,37000,"Palo Alto, California"
+
+John Deere,Agriculture manufacturing,51716,-15.6%,55524,"Moline, Illinois"
+
+Nike,Apparel,51361,0.3%,78400,"Beaverton, Oregon"
+
+Liberty Mutual,Insurance,50429,-4.1%,40000,"Boston, Massachusetts"
+
+Plains All American Pipeline,Petroleum industry,50073,2.8%,4200,"Houston, Texas"
+
+USAA,Insurance,48560,14.3%,38018,"San Antonio, Texas"
+
+Bristol-Myers Squibb,Pharmaceutical industry,48300,7.3%,34100,"New York City, New York"
+
+Ingram Micro,Technology,47984,-0.1%,26125,"Irvine, California"
+
+General Dynamics,Aerospace and defense,47716,12.9%,117000,"Reston, Virginia"
+
+Coca-Cola,Beverage,47061,2.9%,69700,"Atlanta, Georgia"
+
+TIAA,Financials,46946,2.6%,15623,"New York City, New York"
+
+The Travelers Companies,Insurance,46423,12.2%,34000,"New York City, New York"
+
+Eli Lilly,Pharmaceutical industry,45043,32.0%,47000,"Indianapolis, Indiana"
+
+
+
+"Largest Private Companies"
+Name,Industry,Revenue (USD billions),Employees,Headquarters
+
+Cargill,Food industry,177.0,160000,"Minnetonka, Minnesota"
+
+Koch Industries,Conglomerate,125.0,120000,"Wichita, Kansas"
+
+Publix Super Markets,Retail,54.5,250000,"Lakeland, Florida"
+
+"Mars, Incorporated",Food industry,47.0,140000,"McLean, Virginia"
+
+H-E-B,Retail,43.6,145000,"San Antonio, Texas"
+
+Reyes Holdings,Wholesaling,40.0,36000,"Rosemont, Illinois"
+
+Enterprise Holdings,Car rental,35.0,90000,"Clayton, Missouri"
+
+C&S Wholesale Grocers,Wholesaling,34.7,15000,"Keene, New Hampshire"
+
+Love's,Petroleum industry and Retail,26.5,40000,"Oklahoma City, Oklahoma"
+
+Southern Glazer's Wine and Spirits,Food industry,26.0,24000,"Miramar, Florida"

@@ -1,0 +1,240 @@
+Country,Deaths / million,Deaths,Cases
+,World[a],892,"7,100,783"
+,Peru,"6,603","221,060"
+,Bulgaria,"5,679","38,766"
+,North Macedonia,"5,429","9,991"
+,Bosnia and Herzegovina,"5,119","16,406"
+,Hungary,"5,072","49,124"
+,Croatia,"4,807","18,784"
+,Slovenia,"4,686","9,914"
+,Georgia,"4,519","17,151"
+,Montenegro,"4,317","2,654"
+,Czech Republic,"4,106","43,826"
+,Latvia,"4,053","7,624"
+,Moldova,"4,041","12,287"
+,Slovakia,"3,888","21,282"
+,Greece,"3,850","40,097"
+,San Marino,"3,693",126
+,Romania,"3,600","69,002"
+,United States,"3,594","1,227,665"
+,Lithuania,"3,508","9,884"
+,United Kingdom,"3,404","232,112"
+,Brazil,"3,343","703,194"
+,Italy,"3,329","198,523"
+,Chile,"3,298","64,497"
+,Martinique,"3,159","1,104"
+,Poland,"3,151","120,983"
+,Armenia,"3,049","8,785"
+,Gibraltar,"3,002",113
+,Belgium,"2,949","34,339"
+,Paraguay,"2,940","19,880"
+,Trinidad and Tobago,"2,934","4,390"
+,Argentina,"2,880","130,787"
+,European Union[b],"2,827","1,268,795"
+,Portugal,"2,827","29,452"
+,Russia,"2,777","404,290"
+,Colombia,"2,759","142,786"
+,Sweden,"2,754","28,890"
+,Aruba,"2,708",292
+,Ukraine,"2,677","109,927"
+,Serbia,"2,658","18,057"
+,Guadeloupe,"2,654","1,021"
+,France,"2,616","168,162"
+,Mexico,"2,604","335,034"
+,Spain,"2,547","121,852"
+,Bermuda,"2,547",165
+,Guam,"2,536",419
+,Austria,"2,485","22,534"
+,Tunisia,"2,427","29,423"
+,Estonia,"2,333","3,151"
+,French Polynesia,"2,318",650
+,Saint Lucia,"2,293",410
+,Uruguay,"2,269","7,695"
+,Liechtenstein,"2,262",89
+,Suriname,"2,256","1,406"
+,Sint Maarten,"2,182",92
+,Bahamas,"2,135",849
+,Barbados,"2,100",593
+,Germany,"2,080","174,979"
+,Finland,"2,058","11,466"
+,Grenada,"2,035",238
+,Ecuador,"2,023","36,060"
+,Panama,"1,999","8,799"
+,Andorra,"1,994",159
+,Republic of Ireland,"1,929","9,860"
+,Lebanon,"1,905","10,947"
+,Kosovo,"1,869","3,212"
+,Bolivia,"1,853","22,389"
+,Costa Rica,"1,846","9,386"
+,Puerto Rico,"1,832","5,938"
+,Hong Kong,"1,798","13,466"
+,Montserrat,"1,787",8
+,Malta,"1,777",939
+,Monaco,"1,720",67
+,Belize,"1,708",688
+,Denmark,"1,696","10,012"
+,British Virgin Islands,"1,669",64
+,Curaçao,"1,645",305
+,South Africa,"1,644","102,595"
+,Iran,"1,640","146,837"
+,Switzerland,"1,611","14,170"
+,Guyana,"1,596","1,312"
+,Collectivity of Saint Martin,"1,591",46
+,Antigua and Barbuda,"1,572",146
+,Jersey,"1,555",161
+,Luxembourg,"1,530","1,000"
+,United States Virgin Islands,"1,525",132
+,Cyprus,"1,450","1,364"
+,Caribbean Netherlands,"1,430",41
+,Canada,"1,424","55,282"
+,Namibia,"1,422","4,110"
+,Israel,"1,395","12,707"
+,French Guiana,"1,384",413
+,Isle of Man,"1,378",116
+,Seychelles,"1,370",172
+,Netherlands,"1,283","22,986"
+,Jamaica,"1,279","3,634"
+,Albania,"1,275","3,608"
+,Jordan,"1,254","14,122"
+,Saint Vincent and the Grenadines,"1,214",124
+,Eswatini,"1,170","1,427"
+,Turkey,"1,164","101,419"
+,Botswana,"1,148","2,801"
+,Guatemala,"1,132","20,205"
+,Dominica,"1,107",74
+,New Caledonia,"1,093",314
+,Malaysia,"1,076","37,351"
+,Palestine,"1,075","5,708"
+,Honduras,"1,062","11,114"
+,Réunion,"1,056",921
+,Guernsey,"1,050",67
+,Norway,"1,050","5,732"
+,Azerbaijan,"1,005","10,353"
+,Bahrain,"1,001","1,536"
+,Saint Kitts and Nevis,984,46
+,Oman,978,"4,628"
+,Australia,963,"25,236"
+,Fiji,962,885
+,Kazakhstan,951,"19,072"
+,Turks and Caicos Islands,893,41
+,Libya,891,"6,437"
+,Northern Mariana Islands,889,41
+,New Zealand,884,"4,538"
+,Anguilla,844,12
+,Mauritius,841,"1,074"
+,Cabo Verde,802,417
+,Wallis and Futuna,782,9
+,Belarus,775,"7,118"
+,Cuba,771,"8,530"
+,Sri Lanka,740,"16,907"
+,Taiwan,739,"17,672"
+,American Samoa,702,34
+,South Korea,693,"35,934"
+,El Salvador,673,"4,230"
+,Mongolia,630,"2,136"
+,Mayotte,612,187
+,Maldives,602,316
+,Japan,597,"74,694"
+,Philippines,586,"66,864"
+,Indonesia,581,"162,059"
+,Federated States of Micronesia,579,65
+,Iraq,575,"25,375"
+,Palau,562,10
+,Kuwait,559,"2,570"
+,Faroe Islands,518,28
+,Cayman Islands,516,37
+,Iceland,489,186
+,Thailand,487,"34,991"
+,Saint Barthélemy,456,5
+,Morocco,436,"16,305"
+,Vietnam,433,"43,206"
+,Marshall Islands,424,17
+,Nepal,404,"12,034"
+,Brunei,399,182
+,Dominican Republic,390,"4,384"
+,Greenland,374,21
+,India,374,"533,847"
+,Myanmar,362,"19,494"
+,Singapore,358,"2,024"
+,Zimbabwe,357,"5,740"
+,Sao Tome and Principe,353,80
+,Saint Pierre and Miquelon,347,2
+,Lesotho,310,709
+,Saudi Arabia,299,"9,646"
+,Solomon Islands,254,199
+,Qatar,238,690
+,United Arab Emirates,229,"2,349"
+,Egypt,220,"24,830"
+,Venezuela,207,"5,856"
+,Mauritania,204,997
+,Zambia,202,"4,078"
+,Afghanistan,197,"7,998"
+,Comoros,193,161
+,Kiribati,183,24
+,Cambodia,177,"3,056"
+,Bangladesh,174,"29,532"
+,Macau,174,121
+,Djibouti,166,189
+,Algeria,151,"6,881"
+,Kyrgyzstan,147,"1,024"
+,Samoa,144,31
+,Gambia,141,372
+,Syria,140,"3,163"
+,Cook Islands,135,2
+,Malawi,130,"2,686"
+,Gabon,126,307
+,Pakistan,125,"30,656"
+,Tonga,123,13
+,Senegal,111,"1,972"
+,Rwanda,107,"1,468"
+,Kenya,104,"5,689"
+,Sudan,102,"5,046"
+,Equatorial Guinea,101,183
+,Timor-Leste,100,138
+,Tuvalu,99,1
+,Laos,88,671
+,China[c],85,"122,398"
+,Nauru,84,1
+,Guinea-Bissau,84,177
+,Uganda,76,"3,632"
+,Somalia,76,"1,361"
+,Haiti,74,860
+,Cameroon,71,"1,974"
+,Mozambique,68,"2,252"
+,Papua New Guinea,65,670
+,Republic of the Congo,64,389
+,Ethiopia,60,"7,574"
+,Yemen,56,"2,159"
+,Liberia,54,294
+,Angola,54,"1,937"
+,Madagascar,46,"1,428"
+,Vanuatu,44,14
+,Ghana,44,"1,463"
+,Nicaragua,36,245
+,Guinea,33,468
+,Mali,32,743
+,Togo,31,290
+,Eritrea,30,103
+,Uzbekistan,29,"1,016"
+,Ivory Coast,27,835
+,Bhutan,26,21
+,Central African Republic,22,113
+,Burkina Faso,17,400
+,Sierra Leone,15,126
+,Democratic Republic of the Congo,14,"1,474"
+,Nigeria,14,"3,155"
+,South Sudan,13,147
+,Tanzania,13,846
+,Niger,12,315
+,Tajikistan,12,125
+,Benin,11,163
+,Chad,10,194
+,Burundi,1,15
+,Vatican City,0,0
+,Niue,0,0
+,Falkland Islands,0,0
+,"Saint Helena, Ascension and Tristan da Cunha",0,0
+,Pitcairn Islands,0,0
+,Tokelau,0,0
+,North Korea,0,0
+,Turkmenistan,0,0
